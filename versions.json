@@ -1,5 +1,24 @@
 {
   "schema": 1,
-  "desktop": [],
+  "desktop": [
+    {
+      "version": "0.2.4",
+      "platforms": {
+        "darwin-aarch64": {
+          "asset": "Sunlit-universal.app.tar.gz",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNTUvYjJ3WmJkTjZtU2hTblRWZWNCckdweHh1MjdHQUs0UDZQcEh4ZENhdFVqNjJaRWFrWFlNa2tOdGl2WkJ2cDYvZjNVUytxMW5HZjczNEhkK2lEbGo1NThKWDlJWFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTkzMjc3CWZpbGU6U3VubGl0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNAplRXFnU0lOL0Ryc0dNTTFiR0NyR214QTE4SDJxL203dzRNTzlpQ1dWRkt6YmM5UERQR2MwUFNzRUcvRElINTkwOGtuM0xlOXdWaFgxcDFGWVdnQmxEUT09Cg=="
+        },
+        "darwin-x86_64": {
+          "asset": "Sunlit-universal.app.tar.gz",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNTUvYjJ3WmJkTjZtU2hTblRWZWNCckdweHh1MjdHQUs0UDZQcEh4ZENhdFVqNjJaRWFrWFlNa2tOdGl2WkJ2cDYvZjNVUytxMW5HZjczNEhkK2lEbGo1NThKWDlJWFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTkzMjc3CWZpbGU6U3VubGl0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuNAplRXFnU0lOL0Ryc0dNTTFiR0NyR214QTE4SDJxL203dzRNTzlpQ1dWRkt6YmM5UERQR2MwUFNzRUcvRElINTkwOGtuM0xlOXdWaFgxcDFGWVdnQmxEUT09Cg=="
+        }
+      },
+      "buildInputs": {
+        "desktopDigest": "15220db91ecd61cde9e3e52dc397456b62b54c91fe42c1a567b84f3ffe5ebf93",
+        "frontendDigest": "0a235d828fe6f1e94669e2d78909a5c65ebc7300269cb6c03fb016bd9d965618",
+        "nativeApi": 9
+      }
+    }
+  ],
   "frontend": []
 }
