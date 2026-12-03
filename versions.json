@@ -110,5 +110,16 @@
       }
     }
   ],
-  "frontend": []
+  "frontend": [
+    {
+      "version": "0.2.10",
+      "minAppVersion": "0.2.9",
+      "nativeApi": 34,
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNTUvYjJ3WmJkTnpGTUFad2F2a1BBOXR4UjJnYk5KbG0rOEdxUUZ6TTNsNWF1R3lXbFFEcW85bFY1RlV3WU04NzJsUE51V2U4ZXlxMG5OQURrcG5DWis5Um1rMnRWVFFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjY2MjYwCWZpbGU6ZnJvbnRlbmQudGFyLmd6CXZlcnNpb246MC4yLjEwCnBTSEZaeERFdDZ0RUFQTklMV3ZHazY3U0hTN0J4dnZ2N1J6TVJ1dWIraFlCV3NkcWVHcHNETjZnbDA5TGhiU1NPbk9wT21iWlREY3lvQXVCQS9iUERRPT0K",
+      "buildInputs": {
+        "frontendDigest": "4412f68a0fe5d1c26f7aff2a6f20467865b105b4592a6ad3eb7aff4cffb127e6",
+        "nativeApi": 34
+      }
+    }
+  ]
 }
