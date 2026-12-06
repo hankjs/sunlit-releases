@@ -2,6 +2,24 @@
   "schema": 1,
   "desktop": [
     {
+      "version": "0.2.29",
+      "platforms": {
+        "darwin-aarch64": {
+          "asset": "Sunlit-universal.app.tar.gz",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNTUvYjJ3WmJkTjBFenQrWnZISHUyMFYzb2FxRnE0c2tvZVZPQzFIcXA0c05HNVRDVnJ5d3JESm5hTjVXY1l4MGRXdlVxMUhQbm1VckdjbFppL0I5RWMrWU5Kc0NiMEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY0Mjc2CWZpbGU6U3VubGl0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjkKMGdyL0tSdmg0TURCdzQ0WS8xS1Jaek4vWC9hUWxSbXdZbGlPSVBjYU1TRDFMVGJmbnB2VnRYZTN0cW5XMGVsM1pReHFsUkhnaktuMTQvbFI4dktGQVE9PQo="
+        },
+        "darwin-x86_64": {
+          "asset": "Sunlit-universal.app.tar.gz",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNTUvYjJ3WmJkTjBFenQrWnZISHUyMFYzb2FxRnE0c2tvZVZPQzFIcXA0c05HNVRDVnJ5d3JESm5hTjVXY1l4MGRXdlVxMUhQbm1VckdjbFppL0I5RWMrWU5Kc0NiMEFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY0Mjc2CWZpbGU6U3VubGl0LmFwcC50YXIuZ3oJdmVyc2lvbjowLjIuMjkKMGdyL0tSdmg0TURCdzQ0WS8xS1Jaek4vWC9hUWxSbXdZbGlPSVBjYU1TRDFMVGJmbnB2VnRYZTN0cW5XMGVsM1pReHFsUkhnaktuMTQvbFI4dktGQVE9PQo="
+        }
+      },
+      "buildInputs": {
+        "desktopDigest": "d96bacebe66ecb32380be612e1e1db9f51f1785e13be33cab0e9de688bf6f655",
+        "frontendDigest": "8b995fc3d4d1eecf9d4a58e392c186e6b1cd4ab71803b48c713aca2a7212d43a",
+        "nativeApi": 58
+      }
+    },
+    {
       "version": "0.2.28",
       "platforms": {
         "darwin-aarch64": {
@@ -453,6 +471,16 @@
     }
   ],
   "frontend": [
+    {
+      "version": "0.2.29",
+      "minAppVersion": "0.2.29",
+      "nativeApi": 58,
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUNTUvYjJ3WmJkTjV6djVENjFHb1I4TUdiZXFPaDAvNzFLWElFTlJVSnlTa3d2eGlOdkYxU0JmMVZ2eVNKNGFzWjI0VGs2K05ZeWNvcEtFb016ODF2YVliVHpmckR6VEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTY0Mjg0CWZpbGU6ZnJvbnRlbmQudGFyLmd6CXZlcnNpb246MC4yLjI5ClNSVUY2NjJMZTFhanhFQVFUNVpVREV6THk1cGVLeFBDSXJuUmU2bzFVMmxYcU9hbGtrd2hZaVJiZ0E3ditTYkxibndUd3dMbmN6Z0RoRXhLencxeENBPT0K",
+      "buildInputs": {
+        "frontendDigest": "8b995fc3d4d1eecf9d4a58e392c186e6b1cd4ab71803b48c713aca2a7212d43a",
+        "nativeApi": 58
+      }
+    },
     {
       "version": "0.2.28",
       "minAppVersion": "0.2.27",
